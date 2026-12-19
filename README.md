@@ -1,3 +1,22 @@
+# 古月方源 V06 · 头颈与长发
+
+[下载 V06 模型及工程](https://github.com/luzhitao9947/FangYuan-Model/releases/tag/model-v06) · [人像预览](https://github.com/luzhitao9947/FangYuan-Model/releases/download/model-v06/FangYuan_V06_Portrait.png)
+
+基于 [VitruvianGodot](https://github.com/ibrews/VitruvianGodot)。V06 仅含头颈与发型，完整工程含 Blender 源文件、Godot 工程和渲染记录。全身旧版见下方 model-v1。
+
+### V06 SHA-256
+
+~~~
+77e02bf9930e87aff886e1df5fe1d3108a820fd3854c41874ec383dcb756cbef  FangYuan_V06.blend
+6d46494e7cc84dd28de8cc03542cc82411ead6035324efee958d0d8b1516536a  FangYuan_V06.glb
+4763fd6a6e165212cee55749e90319144e014e965d31d54502fef1ebe1b53926  FangYuan_V06_Portrait.png
+3234ef4ecce72297dcb64923e131a8e3bbc52b7f478342bc6f93f09d62bf2bd1  FangYuan_V06_Public.zip
+~~~
+
+---
+
+## 历史版本 model-v1
+
 # FangYuan-Model
 
 [Download model files](https://github.com/luzhitao9947/FangYuan-Model/releases/tag/model-v1)
